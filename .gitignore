@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Backup artifacts / partial copies (never commit anyone's photos)
+*.part
+iphone-backup/
+backup/
+*.HEIC
+*.heic
+*.JPG
+*.jpg
+*.JPEG
+*.jpeg
+*.PNG
+*.png
+*.MOV
+*.mov
+*.MP4
+*.mp4
+
+# macOS
+.DS_Store
+._*
